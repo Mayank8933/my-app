@@ -55,7 +55,7 @@ export default function LoginPage() {
 
             <div className="bg-white rounded-[15px] px-6 py-4">
               <Image
-                src="/bitnora-pos.svg"
+                src="/logo/bitnora-pos.svg"
                 alt="Bitnora logo"
                 width={120}
                 height={20}
