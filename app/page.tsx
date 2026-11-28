@@ -55,7 +55,7 @@ export default function LoginPage() {
 
             <div className="bg-white rounded-[15px] px-6 py-4">
               <Image
-                src="/logo/bitnora-pos.svg"
+                src="/bitnora-pos.svg"
                 alt="Bitnora logo"
                 width={120}
                 height={20}
@@ -140,7 +140,7 @@ export default function LoginPage() {
                       className="text-[12px] font-bold text-[#e49b00] hover:text-[#8B4513]"
                     >
                       Forgot password?
-                    </button>
+                     </button>
                     
                     }
                     
