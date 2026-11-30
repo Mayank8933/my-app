@@ -32,11 +32,6 @@ export default function LoginPage() {
     };
 
 
-     const handleClick = () => {
-    alert("Button clicked!");
-  }; 
-
-
   return (
     <main className="min-h-screen bg-[#eef1f6] flex items-center justify-center p-5 sm:p-8">
 
@@ -93,7 +88,7 @@ export default function LoginPage() {
                   Sign in to your account to continue to your dashboard.
                 </p>
 
-                <form className="mt-8 ">
+                <form className="mt-8 " onSubmit={handleSubmit}>
                   
                
             
@@ -152,9 +147,7 @@ export default function LoginPage() {
       </div>
               <div className=" flex  place-item-center gap-2">
       
-                  <MyButton label= "Sign in" onClick={handleClick}   
-                   className="mt-[30px] h-[50px] w-full rounded-[11px] bg-gradient-to-r from-[#0c998c] to-[#087c73] text-[16px] font-bold text-white shadow-sm transition hover:brightness-95 active:scale-[0.99] text-center"
-                  ></MyButton>  
+                  <MyButton text="Sign in" />
       
       
               </div>
