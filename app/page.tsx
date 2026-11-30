@@ -93,7 +93,7 @@ export default function LoginPage() {
                   
                
             
-         <div className="mb-10 text-[14px] font-bold text-[#101d3a] placeholder:text-[#c6cfdd]">
+         <div className="mb-10 text-[13px] font-bold text-[#101d3a] placeholder:text-[#c6cfdd]">
   
           <InputUser 
             label="Email Address"
@@ -106,7 +106,7 @@ export default function LoginPage() {
           
           /></div>
 
-          <div className="mb-1 text-[14px] font-bold text-[#101d3a] placeholder:text-[#c6cfdd]">
+          <div className="mb-1 text-[13px] font-bold text-[#101d3a] placeholder:text-[#c6cfdd]">
   
   
  

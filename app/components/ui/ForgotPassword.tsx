@@ -66,7 +66,7 @@ export default function ForgotPassword({
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
-          className="w-full border border-gray-200 text-black text-[12px] font-bold rounded-lg px-4 py-3 outline-none focus:ring-1 focus:ring-teal-700 mb-5"
+          className="w-full border border-gray-200 text-black text-[13px] font-bold rounded-lg px-4 py-3 outline-none focus:ring-1 focus:ring-teal-700 mb-5"
         />
 
         {message && (
