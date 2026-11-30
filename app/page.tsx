@@ -5,9 +5,13 @@ import Image from "next/image";
 import { Eye, EyeOff } from "lucide-react";
 import dynamic from "next/dynamic";
 import InputUser from "./components/ui/InputField";
-
 import MyButton from "./components/ui/SubmitButton";
+import axios from "axios";
 
+const response = await axios.get(
+  "https://jsonplaceholder.typicode.com/posts/1"
+);
+console.log(response.data);
 const ForgotPassword = dynamic(() => import("./components/ui/ForgotPassword"),
   {
     loading: () => <p>Loading...</p>,
@@ -24,7 +28,7 @@ export default function LoginPage() {
       preventDefault: () => void;
      })=>{e.preventDefault();
       console.log("Form Data :" , formdata);
-      alert("form submittted successfully");
+      alert("form submitted successfully");
     };
 
 
