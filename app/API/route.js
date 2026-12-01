@@ -1,16 +1,18 @@
 import { NextResponse } from "next/server";
 
-export async function POST(request) {
-
+export async function DELETE(request) {
+  try {
     const body = await request.json();
 
-    const { name, email } = body;
-
     return NextResponse.json({
-        message: "User created successfully",
-        data: {
-            name,
-            email
-        }
+      message: "Data deleted successfully",
+      data: body
     });
+
+  } catch (error) {
+    return NextResponse.json(
+      { message: "Error deleting data" },
+      { status: 500 }
+    );
+  }
 }

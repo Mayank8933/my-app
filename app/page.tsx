@@ -29,6 +29,7 @@ export default function LoginPage() {
      })=>{e.preventDefault();
       console.log("Form Data :" , formdata);
       alert("form submitted successfully");
+      
     };
 
 
